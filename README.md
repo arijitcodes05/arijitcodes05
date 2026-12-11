@@ -1,14 +1,21 @@
+
 <div align="center">
 
-<img src="assets/github-banner.png" width="100%" alt="Arijit Saha — BUILD. INNOVATE. SECURE." />
+<img src="assets/github-banner.png" width="100%" alt="Arijit Saha — Build. Innovate. Secure." />
 
-<br />
+<br/>
 
-<a href="https://github.com/arijitcodes05"><img src="https://img.shields.io/badge/GITHUB-arijitcodes05-101827?style=for-the-badge&logo=github&logoColor=8BE9FD" alt="GitHub profile" /></a>
-<a href="https://www.linkedin.com/in/arijit-saha-741b70329"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-101827?style=for-the-badge&logo=linkedin&logoColor=8BE9FD" alt="LinkedIn" /></a>
-<a href="mailto:arisaha1405@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-101827?style=for-the-badge&logo=gmail&logoColor=8BE9FD" alt="Email" /></a>
+<a href="https://arijitcodes05.github.io/">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-OPEN_WEBSITE-071827?style=for-the-badge&logo=googlechrome&logoColor=8BE9FD&labelColor=07111F" alt="Explore Portfolio" />
+</a>
+<a href="https://github.com/arijitcodes05">
+  <img src="https://img.shields.io/badge/EXPLORE_GITHUB-TECHNICAL_WORK-071827?style=for-the-badge&logo=github&logoColor=8BE9FD&labelColor=07111F" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/arijit-saha-741b70329">
+  <img src="https://img.shields.io/badge/CONNECT-LINKEDIN-071827?style=for-the-badge&logo=linkedin&logoColor=8BE9FD&labelColor=07111F" alt="LinkedIn" />
+</a>
 
-<br /><br />
+<br/><br/>
 
 <img src="assets/circuit-divider.svg" width="100%" alt="" />
 
@@ -16,18 +23,33 @@
 
 <table>
 <tr>
-<td width="25%" align="center" valign="middle">
-<img src="assets/profile-photo.png" width="170" alt="Portrait of Arijit Saha" />
+<td width="27%" align="center" valign="middle">
+
+<img src="assets/profile-photo.png" width="190" alt="Arijit Saha" />
+
+<br/><br/>
+
+**AR. / ENGINEERING**
+
+`CSE × CYBER SECURITY`
+
 </td>
-<td width="75%" valign="middle">
+<td width="73%" valign="middle">
 
 # ARIJIT SAHA
 
-**THIRD-YEAR B.TECH · COMPUTER SCIENCE & ENGINEERING · CYBER SECURITY**
+### PRE-FINAL-YEAR B.TECH STUDENT
+**Computer Science & Engineering · Cyber Security**
 
-### Backend Engineering / Application Security
+### Backend Engineering · Application Security · Software Development
 
-I build practical software, investigate security problems, and learn by turning ideas into working systems. My current direction sits at the intersection of **backend development**, **application security**, and **engineering research**.
+I am an engineering student interested in building reliable software systems, understanding application security, and solving technical problems through structured experimentation.
+
+My work spans backend applications, security-oriented tools, full-stack development, and research-driven learning.
+
+I approach engineering through a combination of **system thinking, implementation, testing, documentation, and continuous improvement.**
+
+<br/>
 
 `BUILD.` &nbsp; `INNOVATE.` &nbsp; `SECURE.`
 
@@ -37,60 +59,64 @@ I build practical software, investigate security problems, and learn by turning 
 
 <div align="center">
 
-`ENGINEERING PORTFOLIO` &nbsp; / &nbsp; `PROJECT-LED LEARNING` &nbsp; / &nbsp; `OPEN TO COLLABORATION`
+`ENGINEERING` &nbsp; · &nbsp; `APPLICATION SECURITY` &nbsp; · &nbsp; `RESEARCH` &nbsp; · &nbsp; `OPEN SOURCE`
 
 </div>
 
 ---
 
-## 00 / Engineering identity
+## 00 / PROFESSIONAL OVERVIEW
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 — BUILD SYSTEMS**
+### 01 — SYSTEMS ENGINEERING
 
-Backend applications, APIs, data workflows, and web interfaces. I focus on understanding how components fit together—not just making a demo run.
+Designing and implementing backend applications, APIs, data workflows, and software components with attention to architecture and maintainability.
 
 </td>
 <td width="50%" valign="top">
 
-**02 — THINK SECURELY**
+### 02 — SECURITY THINKING
 
-Application-security experiments, URL risk signals, dependency findings, and explainable security decisions.
+Exploring application attack surfaces, dependency vulnerabilities, URL analysis, risk signals, and explainable security decisions.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**03 — ENGINEER WITH EVIDENCE**
+### 03 — ENGINEERING DISCIPLINE
 
-Readable implementation, testable boundaries, documented setup, and clear limitations are part of the work.
+Emphasizing readable code, testing, debugging, documentation, and evidence-based technical decisions.
 
 </td>
 <td width="50%" valign="top">
 
-**04 — KEEP LEARNING**
+### 04 — RESEARCH & DEVELOPMENT
 
-Building fundamentals through project work, research exposure, technical reading, and iterative improvement.
+Connecting theoretical concepts with practical implementation through experimentation, technical exploration, and research exposure.
 
 </td>
 </tr>
 </table>
 
-> I am a student developer building a stronger engineering foundation through public projects. The technologies below are documented in my repositories; they are not proficiency ratings or claims of professional experience.
+> My GitHub documents an evolving engineering journey. Projects are presented according to their actual implementation scope, with prototypes and educational demonstrations distinguished from production systems.
 
-## 01 / Technical landscape
+---
+
+## 01 / TECHNICAL LANDSCAPE
 
 <div align="center">
 
-**LANGUAGES & WEB**
+**PROGRAMMING & FRONTEND**
 
 <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react" alt="Python, JavaScript, TypeScript, HTML, CSS and React" />
 
-**BACKEND, DATA & TOOLING**
+<br/><br/>
+
+**BACKEND, DATABASE & DEVELOPMENT**
 
 <img src="https://skillicons.dev/icons?i=fastapi,django,sqlite,mysql,git,github" alt="FastAPI, Django, SQLite, MySQL, Git and GitHub" />
 
@@ -100,7 +126,7 @@ Building fundamentals through project work, research exposure, technical reading
 <tr>
 <td width="33%" valign="top">
 
-**APPLICATION ENGINEERING**
+**APPLICATION DEVELOPMENT**
 
 - Python
 - FastAPI
@@ -108,6 +134,7 @@ Building fundamentals through project work, research exposure, technical reading
 - React
 - TypeScript
 - JavaScript
+- HTML / CSS
 
 </td>
 <td width="33%" valign="top">
@@ -123,21 +150,24 @@ Building fundamentals through project work, research exposure, technical reading
 </td>
 <td width="34%" valign="top">
 
-**SECURITY & QUALITY**
+**SECURITY & ENGINEERING**
 
 - URL risk heuristics
-- Dependency finding prioritization
-- Evidence-backed explanations
-- Python `unittest`
+- Dependency vulnerability analysis
+- Explainable risk signals
+- Python unittest
 - Git / GitHub
+- Software documentation
 
 </td>
 </tr>
 </table>
 
-## 02 / Selected engineering work
+---
 
-<sub>FOUR FEATURED BUILDS &nbsp;·&nbsp; PROTOTYPES, DEMONSTRATIONS AND LEARNING PROJECTS</sub>
+## 02 / SELECTED ENGINEERING PROJECTS
+
+<sub>FOUR FEATURED PROJECTS · IMPLEMENTATION-FOCUSED CASE STUDIES</sub>
 
 <table>
 <tr>
@@ -145,34 +175,36 @@ Building fundamentals through project work, research exposure, technical reading
 
 ### 01 — PayShield AI
 
-**PAYMENT RISK / EXPLAINABLE DECISIONS**
+**PAYMENT RISK INTELLIGENCE**
 
-A local prototype for inspecting risk signals in test payment orders.
+A local prototype for evaluating risk signals in test payment orders.
 
-- Assesses PayPal Sandbox orders with deterministic rules.
-- Shows contributing evidence behind a risk result.
-- Supports optional AI-generated explanations separately from the rule-based decision.
+- Deterministic risk assessment.
+- Evidence-backed risk explanations.
+- PayPal Sandbox integration.
+- Optional AI-generated explanations.
 
-`Python` `FastAPI` `SQLite` `React` `TypeScript`
+`PYTHON` `FASTAPI` `SQLITE` `REACT` `TYPESCRIPT`
 
-[↗ VIEW REPOSITORY](https://github.com/arijitcodes05/Pay-sheild)
+<a href="https://github.com/arijitcodes05/Pay-sheild">↗ EXPLORE SOURCE CODE</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 02 — CodeSentinel
 
-**DEPENDENCY SECURITY / CONTEXTUAL PRIORITIZATION**
+**DEPENDENCY SECURITY INTELLIGENCE**
 
-A prototype for making Python dependency findings easier to review in application context.
+A prototype focused on contextual prioritization of Python dependency vulnerability findings.
 
-- Uses OSV data as a vulnerability information source.
-- Combines application context with deterministic scoring.
-- Presents evidence-backed explanations for findings.
+- OSV vulnerability information.
+- Application-context-aware scoring.
+- Evidence-based finding explanations.
+- Security-oriented review workflow.
 
-`Python` `FastAPI` `OSV` `HTML` `CSS` `JavaScript`
+`PYTHON` `FASTAPI` `OSV` `HTML` `CSS` `JAVASCRIPT`
 
-[↗ VIEW REPOSITORY](https://github.com/arijitcodes05/Code-sentinel)
+<a href="https://github.com/arijitcodes05/Code-sentinel">↗ EXPLORE SOURCE CODE</a>
 
 </td>
 </tr>
@@ -183,107 +215,164 @@ A prototype for making Python dependency findings easier to review in applicatio
 
 **THREAT ANALYSIS / URL INSPECTION**
 
-An educational browser and command-line tool for inspecting suspicious URL and page signals.
+An educational browser and command-line tool for examining suspicious URL and page signals.
 
-- Applies explainable URL and page heuristics.
-- Presents warning reasons in browser and CLI workflows.
-- Designed as a learning tool, not a production anti-phishing service.
+- Explainable URL heuristics.
+- Page-signal inspection.
+- Browser and CLI workflows.
+- Warning reasons for security learning.
 
-`Python` `HTML` `CSS` `JavaScript`
+`PYTHON` `HTML` `CSS` `JAVASCRIPT`
 
-[↗ VIEW REPOSITORY](https://github.com/arijitcodes05/Phising_link_analyzer)
+<a href="https://github.com/arijitcodes05/Phising_link_analyzer">↗ EXPLORE SOURCE CODE</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 04 — ReliefDAO
 
-**WORKFLOW SYSTEMS / ROLE-BASED REVIEW**
+**DIGITAL WORKFLOW / ROLE-BASED REVIEW**
 
-A Django demonstration for modelling relief projects, donations, and supporting-proof review.
+A Django demonstration modelling relief projects, donations, and supporting-proof review.
 
-- Includes role-based project and donation workflows.
-- Models proof submission and review steps.
-- Documents demo data and MySQL / SQLite setup options.
+- Role-based project workflows.
+- Donation management.
+- Proof submission and review.
+- MySQL / SQLite setup options.
 
-`Python` `Django` `MySQL` `SQLite`
+`PYTHON` `DJANGO` `MYSQL` `SQLITE`
 
-[↗ VIEW REPOSITORY](https://github.com/arijitcodes05/Relief_Dao)
+<a href="https://github.com/arijitcodes05/Relief_Dao">↗ EXPLORE SOURCE CODE</a>
 
 </td>
 </tr>
 </table>
 
-<sub>PROJECT SCOPE NOTE — These are student projects and prototypes. Their descriptions intentionally distinguish implemented demonstrations from production-grade services.</sub>
+<div align="center">
 
-## 03 / Full repository index
+<a href="https://arijitcodes05.github.io/">
 
-<sub>11 PUBLIC REPOSITORIES · THE FOUR FEATURED PROJECTS PLUS SEVEN ADDITIONAL BUILDS</sub>
+<img src="https://img.shields.io/badge/VIEW_DETAILED_PROJECT_CASE_STUDIES-EXPLORE_THE_PORTFOLIO-071827?style=for-the-badge&logo=googlechrome&logoColor=8BE9FD" alt="Detailed project case studies" />
 
-| # | Repository | Engineering note |
+</a>
+
+</div>
+
+<sub>PROJECT SCOPE: These projects include student prototypes, educational tools, and demonstrations. Their descriptions intentionally avoid unsupported production-readiness claims.</sub>
+
+---
+
+## 03 / COMPLETE REPOSITORY INDEX
+
+<sub>11 PUBLIC REPOSITORIES · A BROADER RECORD OF DEVELOPMENT AND ENGINEERING PRACTICE</sub>
+
+| ID | Repository | Engineering domain |
 |:--:|---|---|
-| 01 | [PayShield AI](https://github.com/arijitcodes05/Pay-sheild) | Inspectable risk signals for test payment orders |
-| 02 | [CodeSentinel](https://github.com/arijitcodes05/Code-sentinel) | Context-aware dependency finding prioritization |
-| 03 | [URL Forensics](https://github.com/arijitcodes05/Phising_link_analyzer) | Explainable URL and page heuristics |
-| 04 | [ReliefDAO](https://github.com/arijitcodes05/Relief_Dao) | Role-based relief workflow demonstration |
-| 05 | [Library Management System](https://github.com/arijitcodes05/Library_managing_system) | Django catalog, member, and loan workflows |
-| 06 | [Unit Converter](https://github.com/arijitcodes05/Unit-converter) | Python CLI and Tkinter converter with separated logic |
-| 07 | [JSON To-Do List](https://github.com/arijitcodes05/JSON-To-Do-List) | CLI task list with JSON persistence |
-| 08 | [Word Report](https://github.com/arijitcodes05/Word-Report) | Text-file line, word, and frequency reporting |
-| 09 | [Library Loan Helpers Tests](https://github.com/arijitcodes05/Testing-practice-library-loan-helpers) | Standard-library tests for loan rules and boundary cases |
-| 10 | [My Portfolio](https://github.com/arijitcodes05/My_Portfolio) | HTML / CSS portfolio site |
-| 11 | [Profile README](https://github.com/arijitcodes05/arijitcodes05) | This profile and project index |
+| 01 | [PayShield AI](https://github.com/arijitcodes05/Pay-sheild) | Payment risk assessment |
+| 02 | [CodeSentinel](https://github.com/arijitcodes05/Code-sentinel) | Dependency security |
+| 03 | [URL Forensics](https://github.com/arijitcodes05/Phising_link_analyzer) | URL threat analysis |
+| 04 | [ReliefDAO](https://github.com/arijitcodes05/Relief_Dao) | Django workflow systems |
+| 05 | [Library Management System](https://github.com/arijitcodes05/Library_managing_system) | Application development |
+| 06 | [Unit Converter](https://github.com/arijitcodes05/Unit-converter) | Python / Tkinter |
+| 07 | [JSON To-Do List](https://github.com/arijitcodes05/JSON-To-Do-List) | CLI / JSON persistence |
+| 08 | [Word Report](https://github.com/arijitcodes05/Word-Report) | Text processing |
+| 09 | [Library Loan Helpers Tests](https://github.com/arijitcodes05/Testing-practice-library-loan-helpers) | Software testing |
+| 10 | [My Portfolio](https://github.com/arijitcodes05/My_Portfolio) | HTML / CSS |
+| 11 | [GitHub Profile](https://github.com/arijitcodes05/arijitcodes05) | Professional profile |
 
-## 04 / Research
+---
 
-**“Intelligent Control of WSN-based Monitoring Systems using Neuro-Fuzzy Models”**
+## 04 / RESEARCH & ACADEMIC WORK
 
-Co-authored paper listed in the **2025 STEPCon proceedings**, pages 52–57.
+### Intelligent Control of WSN-based Monitoring Systems using Neuro-Fuzzy Models
 
-- [DOI — IEEE Xplore](https://doi.org/10.1109/STEPCon66008.2025.11473443)
-- [GNIT research directory](https://gnit.ac.in/wp-content/uploads/2026/06/final-research-directory-2024-2026.pdf)
+Co-authored research paper listed in the **2025 STEPCon proceedings**, pages 52–57.
 
-## 05 / How I approach engineering
+**Research references**
+
+- [IEEE Xplore — DOI: 10.1109/STEPCon66008.2025.11473443](https://doi.org/10.1109/STEPCon66008.2025.11473443)
+- [GNIT Research Directory](https://gnit.ac.in/wp-content/uploads/2026/06/final-research-directory-2024-2026.pdf)
+
+---
+
+## 05 / ENGINEERING METHODOLOGY
+
+I approach technical problems as an engineering process rather than simply a coding exercise.
 
 ```text
-UNDERSTAND THE PROBLEM
-        ↓
-MAP THE SYSTEM & ITS TRUST BOUNDARIES
-        ↓
-IMPLEMENT A SMALL, REVIEWABLE SOLUTION
-        ↓
-TEST IMPORTANT PATHS AND EDGE CASES
-        ↓
-DOCUMENT THE SETUP, EVIDENCE & LIMITATIONS
-        ↓
-ITERATE
+       PROBLEM DEFINITION
+               │
+               ▼
+       SYSTEM UNDERSTANDING
+               │
+               ▼
+       ARCHITECTURE & DESIGN
+               │
+               ▼
+       IMPLEMENTATION
+               │
+               ▼
+       TESTING & VALIDATION
+               │
+               ▼
+       DOCUMENTATION
+               │
+               ▼
+       ITERATION & IMPROVEMENT
 ```
 
-I aim to make software understandable as well as functional: clear responsibilities, inspectable decisions, useful tests, and honest documentation. I am continuing to strengthen my foundations in backend engineering, application security, data structures, networking, and secure software design.
+My focus is on understanding why a solution works, identifying its limitations, and making implementation decisions that can be explained and evaluated.
 
-## 06 / Current direction
+---
 
-- **Backend engineering** — APIs, application structure, data handling, and maintainable services.
-- **Application security** — understanding attack surfaces, trust boundaries, and explainable security signals.
-- **Engineering practice** — testing, debugging, documentation, and thoughtful code review.
-- **Research mindset** — learning to connect technical ideas with measurable, well-described problems.
+## 06 / CURRENT ENGINEERING DIRECTION
 
-## 07 / Connect
+| Focus | Areas of exploration |
+|---|---|
+| Backend engineering | API design, application architecture, data handling |
+| Application security | Attack surfaces, dependency security, secure software |
+| Software development | Maintainability, testing, debugging, integration |
+| Computer science | Data structures, algorithms, networking |
+| Research | Technical experimentation and evidence-based analysis |
+
+---
+
+## 07 / PROFESSIONAL CONNECT
 
 <div align="center">
 
+<img src="assets/circuit-divider.svg" width="100%" alt="" />
+
 ### BUILD. INNOVATE. SECURE.
 
-Open to internship conversations, collaborative student projects, open-source contributions, and technical discussions around backend engineering and application security.
+**Open to internship opportunities, engineering collaborations, research discussions, and meaningful open-source contributions.**
 
-<a href="mailto:arisaha1405@gmail.com"><img src="https://img.shields.io/badge/EMAIL-arisaha1405%40gmail.com-101827?style=for-the-badge&logo=gmail&logoColor=8BE9FD" alt="Email Arijit" /></a>
-<a href="https://www.linkedin.com/in/arijit-saha-741b70329"><img src="https://img.shields.io/badge/LINKEDIN-Arijit_Saha-101827?style=for-the-badge&logo=linkedin&logoColor=8BE9FD" alt="LinkedIn profile" /></a>
-<a href="https://github.com/arijitcodes05"><img src="https://img.shields.io/badge/GITHUB-arijitcodes05-101827?style=for-the-badge&logo=github&logoColor=8BE9FD" alt="GitHub profile" /></a>
+<br/>
 
-<br /><br />
+<a href="mailto:arisaha1405@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-START_A_CONVERSATION-071827?style=for-the-badge&logo=gmail&logoColor=8BE9FD" alt="Email" />
+</a>
+
+<a href="https://www.linkedin.com/in/arijit-saha-741b70329">
+<img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-071827?style=for-the-badge&logo=linkedin&logoColor=8BE9FD" alt="LinkedIn" />
+</a>
+
+<a href="https://github.com/arijitcodes05">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-071827?style=for-the-badge&logo=github&logoColor=8BE9FD" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<a href="https://arijitcodes05.github.io/">
+<img src="https://img.shields.io/badge/PORTFOLIO-FULL_ENGINEERING_PROFILE-00BCEB?style=for-the-badge&logo=googlechrome&logoColor=07111F" alt="Portfolio website" />
+</a>
+
+<br/><br/>
 
 <img src="assets/circuit-divider.svg" width="100%" alt="" />
 
-<sub>DESIGNED AS A LIVING ENGINEERING LOG · UPDATED AS THE WORK EVOLVES</sub>
+<sub>ENGINEERING IS AN ITERATIVE PROCESS.</sub>
+
+<sub>DESIGNED TO EVOLVE WITH EVERY PROJECT, EXPERIMENT AND TECHNICAL MILESTONE.</sub>
 
 </div>
