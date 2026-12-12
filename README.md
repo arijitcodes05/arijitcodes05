@@ -1,36 +1,36 @@
-&#x20;\<div align="center">
+&#x20;<div align="center">
 
-\<a href="[https://arijitcodes05-portfolio.vercel.app/](https://arijitcodes05-portfolio.vercel.app/)">
-&#x20; \<img src="assets/github-banner.png" width="100%" alt="Arijit Saha — Build. Innovate. Secure." />
-\</a>
+<a href="https://arijitcodes05-portfolio.vercel.app/">
+&#x20; <img src="assets/github-banner.png" width="100%" alt="Arijit Saha — Build. Innovate. Secure." />
+</a>
 
-\<br />
+<br />
 
-\<a href="[https://arijitcodes05-portfolio.vercel.app/](https://arijitcodes05-portfolio.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/OPEN_PORTFOLIO-Explore_the_interactive_site-081522?style=for-the-badge&logo=vercel&logoColor=8BE9FD&labelColor=07111F](https://img.shields.io/badge/OPEN_PORTFOLIO-Explore_the_interactive_site-081522?style=for-the-badge\&logo=vercel\&logoColor=8BE9FD\&labelColor=07111F)" alt="Open Arijit's interactive portfolio" />
-\</a>
-\&nbsp;
-\<a href="[https://github.com/arijitcodes05](https://github.com/arijitcodes05)">
-&#x20; \<img src="[https://img.shields.io/badge/GITHUB-Explore_the_work-081522?style=for-the-badge&logo=github&logoColor=F4F7FA&labelColor=07111F](https://img.shields.io/badge/GITHUB-Explore_the_work-081522?style=for-the-badge\&logo=github\&logoColor=F4F7FA\&labelColor=07111F)" alt="Explore Arijit's GitHub work" />
-\</a>
-\&nbsp;
-\<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=arisaha1405%40gmail.com](https://mail.google.com/mail/?view=cm\&fs=1\&to=arisaha1405%40gmail.com)">
-&#x20; \<img src="[https://img.shields.io/badge/EMAIL-Start_a_conversation-081522?style=for-the-badge&logo=gmail&logoColor=8BE9FD&labelColor=07111F](https://img.shields.io/badge/EMAIL-Start_a_conversation-081522?style=for-the-badge\&logo=gmail\&logoColor=8BE9FD\&labelColor=07111F)" alt="Email Arijit" />
-\</a>
+<a href="https://arijitcodes05-portfolio.vercel.app/">
+&#x20; <img src="https://img.shields.io/badge/OPEN_PORTFOLIO-Explore_the_interactive_site-081522?style=for-the-badge&logo=vercel&logoColor=8BE9FD&labelColor=07111F" alt="Open Arijit's interactive portfolio" />
+</a>
+&nbsp;
+<a href="https://github.com/arijitcodes05">
+&#x20; <img src="https://img.shields.io/badge/GITHUB-Explore_the_work-081522?style=for-the-badge&logo=github&logoColor=F4F7FA&labelColor=07111F" alt="Explore Arijit's GitHub work" />
+</a>
+&nbsp;
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=arisaha1405%40gmail.com">
+&#x20; <img src="https://img.shields.io/badge/EMAIL-Start_a_conversation-081522?style=for-the-badge&logo=gmail&logoColor=8BE9FD&labelColor=07111F" alt="Email Arijit" />
+</a>
 
-\<br />\<br />
+<br /><br />
 
-\<a href="#profile">PROFILE\</a>  · 
-\<a href="#systems">SYSTEMS\</a>  · 
-\<a href="#toolkit">TOOLKIT\</a>  · 
-\<a href="#research">RESEARCH\</a>  · 
-\<a href="#contact">CONTACT\</a>
+<a href="#profile">PROFILE</a>  · 
+<a href="#systems">SYSTEMS</a>  · 
+<a href="#toolkit">TOOLKIT</a>  · 
+<a href="#research">RESEARCH</a>  · 
+<a href="#contact">CONTACT</a>
 
-\</div>
+</div>
 
-\<br />
+<br />
 
-\<a id="profile">\</a>
+<a id="profile"></a>
 
 ## ARIJIT SAHA
 
@@ -40,66 +40,66 @@ I build backend software and security-focused tools, with an interest in systems
 
 I care about clear system boundaries, evidence-backed behavior, useful tests, and honest documentation of what a prototype can—and cannot—claim.
 
-\<div align="center">
+<div align="center">
 
-\<img src="assets/readme/floating-stickers.svg" width="100%" alt="Glass-effect profile labels for backend engineering, application security, research, and internships" />
+<img src="assets/readme/floating-stickers.svg" width="100%" alt="Glass-effect profile labels for backend engineering, application security, research, and internships" />
 
-\</div>
+</div>
 
 ---
 
-\<a id="systems">\</a>
+<a id="systems"></a>
 
 ## SELECTED SYSTEMS
 
-\<sub>FOUR PROJECTS · DISTINCT ENGINEERING QUESTIONS · DOCUMENTED SCOPE\</sub>
+<sub>FOUR PROJECTS · DISTINCT ENGINEERING QUESTIONS · DOCUMENTED SCOPE</sub>
 
 ### 01   PAYSHIELD AI
 
-\<sub>PAYMENT RISK INTELLIGENCE / FLAGSHIP CASE STUDY\</sub>
+<sub>PAYMENT RISK INTELLIGENCE / FLAGSHIP CASE STUDY</sub>
 
-\<details open>
-&#x20; \<summary>\<strong>Explore the architecture and engineering decisions\</strong>\</summary>
+<details open>
+&#x20; <summary><strong>Explore the architecture and engineering decisions</strong></summary>
 
-&#x20; \<br />
+&#x20; <br />
 
-&#x20; \<a href="[https://github.com/arijitcodes05/Pay-sheild](https://github.com/arijitcodes05/Pay-sheild)">
-&#x20;   \<img src="assets/readme/payshield.svg" width="100%" alt="PayShield AI transaction assessment architecture and data flow" />
-&#x20; \</a>
+&#x20; <a href="https://github.com/arijitcodes05/Pay-sheild">
+&#x20;   <img src="assets/readme/payshield.svg" width="100%" alt="PayShield AI transaction assessment architecture and data flow" />
+&#x20; </a>
 
-**Problem**\<br />
+**Problem**<br />
 A review of a test payment should show which observed signals affected its assessment. Missing context should remain unknown instead of silently becoming evidence.
 
-**System design**\<br />
+**System design**<br />
 The application retrieves approved PayPal Sandbox orders, derives history from orders observed locally, pseudonymizes payer identifiers, applies deterministic backend rules, and stores assessments in SQLite. An optional bounded AI job explains the result but cannot alter its score. If that service fails, a labelled fallback explanation is saved.
 
-**Implemented**\<br />
+**Implemented**<br />
 Inspectable rules and score bands · manual simulator · review dashboard · activity log · mocked provider tests.
 
-**Stack**\<br />
+**Stack**<br />
 `Python` `FastAPI` `SQLite` `React` `TypeScript` `PayPal Sandbox`
 
-**Scope boundary**\<br />
+**Scope boundary**<br />
 An educational local prototype. Its score is not a fraud probability, and thresholds have not been calibrated against labelled data.
 
 [**↗ Explore the PayShield AI repository**](https://github.com/arijitcodes05/Pay-sheild)
 
-\</details>
+</details>
 
-\<br />
+<br />
 
 ### 02   CODESENTINEL
 
-\<sub>DEPENDENCY SECURITY / CONTEXTUAL PRIORITIZATION\</sub>
+<sub>DEPENDENCY SECURITY / CONTEXTUAL PRIORITIZATION</sub>
 
-\<details>
-&#x20; \<summary>\<strong>Explore the dependency review approach\</strong>\</summary>
+<details>
+&#x20; <summary><strong>Explore the dependency review approach</strong></summary>
 
-&#x20; \<br />
+&#x20; <br />
 
-&#x20; \<a href="[https://github.com/arijitcodes05/Code-sentinel](https://github.com/arijitcodes05/Code-sentinel)">
-&#x20;   \<img src="assets/readme/codesentinel.svg" width="100%" alt="CodeSentinel dependency review and prioritization workflow" />
-&#x20; \</a>
+&#x20; <a href="https://github.com/arijitcodes05/Code-sentinel">
+&#x20;   <img src="assets/readme/codesentinel.svg" width="100%" alt="CodeSentinel dependency review and prioritization workflow" />
+&#x20; </a>
 
 Parses Python requirement pins, queries OSV advisory data, and combines advisory severity with supplied context such as production use, exposure, runtime, and dependency role. Deterministic rules set review priority; optional AI text explains the result.
 
@@ -109,22 +109,22 @@ Parses Python requirement pins, queries OSV advisory data, and combines advisory
 
 [**↗ Explore the CodeSentinel repository**](https://github.com/arijitcodes05/Code-sentinel)
 
-\</details>
+</details>
 
-\<br />
+<br />
 
 ### 03   URL FORENSICS
 
-\<sub>APPLICATION SECURITY / TRANSPARENT URL ANALYSIS\</sub>
+<sub>APPLICATION SECURITY / TRANSPARENT URL ANALYSIS</sub>
 
-\<details>
-&#x20; \<summary>\<strong>Explore the analysis flow\</strong>\</summary>
+<details>
+&#x20; <summary><strong>Explore the analysis flow</strong></summary>
 
-&#x20; \<br />
+&#x20; <br />
 
-&#x20; \<a href="[https://github.com/arijitcodes05/Phising_link_analyzer](https://github.com/arijitcodes05/Phising_link_analyzer)">
-&#x20;   \<img src="assets/readme/url-forensics.svg" width="100%" alt="URL Forensics analysis flow" />
-&#x20; \</a>
+&#x20; <a href="https://github.com/arijitcodes05/Phising_link_analyzer">
+&#x20;   <img src="assets/readme/url-forensics.svg" width="100%" alt="URL Forensics analysis flow" />
+&#x20; </a>
 
 Examines URL and page signals—including redirects, suspicious forms, hidden iframes, and obfuscated scripts—and presents heuristic findings. Available as a browser tool and Python CLI.
 
@@ -134,22 +134,22 @@ Examines URL and page signals—including redirects, suspicious forms, hidden if
 
 [**↗ Explore the URL Forensics repository**](https://github.com/arijitcodes05/Phising_link_analyzer)
 
-\</details>
+</details>
 
-\<br />
+<br />
 
 ### 04   RELIEFDAO
 
-\<sub>WORKFLOW ENGINEERING / ROLE-BASED DJANGO APPLICATION\</sub>
+<sub>WORKFLOW ENGINEERING / ROLE-BASED DJANGO APPLICATION</sub>
 
-\<details>
-&#x20; \<summary>\<strong>Explore the workflow\</strong>\</summary>
+<details>
+&#x20; <summary><strong>Explore the workflow</strong></summary>
 
-&#x20; \<br />
+&#x20; <br />
 
-&#x20; \<a href="[https://github.com/arijitcodes05/Relief_Dao](https://github.com/arijitcodes05/Relief_Dao)">
-&#x20;   \<img src="assets/readme/reliefdao.svg" width="100%" alt="ReliefDAO project approval and supporting-proof workflow" />
-&#x20; \</a>
+&#x20; <a href="https://github.com/arijitcodes05/Relief_Dao">
+&#x20;   <img src="assets/readme/reliefdao.svg" width="100%" alt="ReliefDAO project approval and supporting-proof workflow" />
+&#x20; </a>
 
 A Django demonstration for NGO project approval, donation records, supporting-proof review, and community voting, with role-specific screens and local SQLite or MySQL setup paths.
 
@@ -159,19 +159,19 @@ A Django demonstration for NGO project approval, donation records, supporting-pr
 
 [**↗ Explore the ReliefDAO repository**](https://github.com/arijitcodes05/Relief_Dao)
 
-\</details>
+</details>
 
 ---
 
-\<a id="toolkit">\</a>
+<a id="toolkit"></a>
 
 ## ENGINEERING TOOLKIT
 
-\<div align="center">
+<div align="center">
 
-\<img src="assets/readme/stack.svg" width="100%" alt="Technology areas represented in Arijit's public project work" />
+<img src="assets/readme/stack.svg" width="100%" alt="Technology areas represented in Arijit's public project work" />
 
-\</div>
+</div>
 
 | DOMAIN                      | TECHNOLOGIES USED IN PROJECTS                      |
 | :-------------------------- | :------------------------------------------------- |
@@ -181,7 +181,7 @@ A Django demonstration for NGO project approval, donation records, supporting-pr
 | **Security & integrations** | OSV API · URL analysis heuristics · PayPal Sandbox |
 | **Engineering practice**    | Git · GitHub · Python `unittest`                   |
 
-\<sub>Technologies listed are drawn from project work; this is not a proficiency ranking.\</sub>
+<sub>Technologies listed are drawn from project work; this is not a proficiency ranking.</sub>
 
 ### REPOSITORY DIRECTORY
 
@@ -199,7 +199,7 @@ A Django demonstration for NGO project approval, donation records, supporting-pr
 | [My Portfolio ↗](https://github.com/arijitcodes05/My_Portfolio)                                        | Earlier HTML and CSS portfolio                  |
 | [Profile repository ↗](https://github.com/arijitcodes05/arijitcodes05)                                 | Profile README and visual assets                |
 
-\<a id="research">\</a>
+<a id="research"></a>
 
 ## RESEARCH & ACADEMICS
 
@@ -209,10 +209,10 @@ A Django demonstration for NGO project approval, donation records, supporting-pr
 
 Research on neuro-fuzzy models for intelligent control in wireless-sensor-network monitoring systems.
 
-[**↗ Read the paper via DOI**](https://doi.org/10.1109/STEPCon66008.2025.11473443)\<br />
+[**↗ Read the paper via DOI**](https://doi.org/10.1109/STEPCon66008.2025.11473443)<br />
 [↗ GNIT research directory](https://gnit.ac.in/wp-content/uploads/2026/06/final-research-directory-2024-2026.pdf)
 
-**Academic program**\<br />
+**Academic program**<br />
 B.Tech · Computer Science & Engineering (Cyber Security) · Pre-final year
 
 ---
@@ -245,36 +245,36 @@ I am looking to deepen that foundation through internship experience, research, 
 
 ### GITHUB ACTIVITY
 
-\<div align="center">
+<div align="center">
 
-\<img src="assets/readme/activity.svg" width="100%" alt="Snapshot of public repository commit activity by month" />
+<img src="assets/readme/activity.svg" width="100%" alt="Snapshot of public repository commit activity by month" />
 
-\</div>
+</div>
 
-\<sub>A dated snapshot of public repository history—not a measure of effort, code quality, or proficiency.\</sub>
+<sub>A dated snapshot of public repository history—not a measure of effort, code quality, or proficiency.</sub>
 
 [**↗ View the GitHub profile and contribution history**](https://github.com/arijitcodes05)
 
 ---
 
-\<a id="contact">\</a>
+<a id="contact"></a>
 
 ## CONTACT
 
 Open to **software engineering and application-security internships**, research discussions, and project collaboration.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://arijitcodes05-portfolio.vercel.app/](https://arijitcodes05-portfolio.vercel.app/)">
-&#x20; \<img src="assets/readme/portfolio-cta.svg" width="100%" alt="Visit Arijit's interactive portfolio website" />
-\</a>
+<a href="https://arijitcodes05-portfolio.vercel.app/">
+&#x20; <img src="assets/readme/portfolio-cta.svg" width="100%" alt="Visit Arijit's interactive portfolio website" />
+</a>
 
-\<br />\<br />
+<br /><br />
 
-\<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=arisaha1405%40gmail.com](https://mail.google.com/mail/?view=cm\&fs=1\&to=arisaha1405%40gmail.com)">   \<img src="[https://img.shields.io/badge/EMAIL-arisaha1405%40gmail.com-071827?style=for-the-badge&logo=gmail&logoColor=8BE9FD&labelColor=07111F](https://img.shields.io/badge/EMAIL-arisaha1405%40gmail.com-071827?style=for-the-badge\&logo=gmail\&logoColor=8BE9FD\&labelColor=07111F)" alt="Email Arijit at arisaha1405\@gmail.com" /> \</a> \&nbsp; \<a href="[https://www.linkedin.com/in/arijit-saha-741b70329](https://www.linkedin.com/in/arijit-saha-741b70329)">   \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-071827?style=for-the-badge&logo=linkedin&logoColor=8BE9FD&labelColor=07111F](https://img.shields.io/badge/LINKEDIN-Connect-071827?style=for-the-badge\&logo=linkedin\&logoColor=8BE9FD\&labelColor=07111F)" alt="Connect with Arijit on LinkedIn" /> \</a> \&nbsp; \<a href="[https://github.com/arijitcodes05](https://github.com/arijitcodes05)">   \<img src="[https://img.shields.io/badge/GITHUB-Explore_projects-071827?style=for-the-badge&logo=github&logoColor=8BE9FD&labelColor=07111F](https://img.shields.io/badge/GITHUB-Explore_projects-071827?style=for-the-badge\&logo=github\&logoColor=8BE9FD\&labelColor=07111F)" alt="Explore Arijit's GitHub projects" /> \</a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=arisaha1405%40gmail.com">   <img src="https://img.shields.io/badge/EMAIL-arisaha1405%40gmail.com-071827?style=for-the-badge&logo=gmail&logoColor=8BE9FD&labelColor=07111F" alt="Email Arijit at arisaha1405\@gmail.com" /> </a> &nbsp; <a href="https://www.linkedin.com/in/arijit-saha-741b70329">   <img src="https://img.shields.io/badge/LINKEDIN-Connect-071827?style=for-the-badge&logo=linkedin&logoColor=8BE9FD&labelColor=07111F" alt="Connect with Arijit on LinkedIn" /> </a> &nbsp; <a href="https://github.com/arijitcodes05">   <img src="https://img.shields.io/badge/GITHUB-Explore_projects-071827?style=for-the-badge&logo=github&logoColor=8BE9FD&labelColor=07111F" alt="Explore Arijit's GitHub projects" /> </a>
 
-\<br />\<br />
+<br /><br />
 
-\<sub>BUILD  ·  INNOVATE  ·  SECURE\</sub>
+<sub>BUILD  ·  INNOVATE  ·  SECURE</sub>
 
-\</div>
+</div>
