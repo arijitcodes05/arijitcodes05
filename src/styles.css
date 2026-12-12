@@ -645,3 +645,87 @@ html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
   .primary-nav { top: calc(100% + .35rem); left: var(--pad); right: var(--pad); border: 1px solid var(--line-strong); border-radius: 1.1rem; padding: .8rem 1.1rem 1.1rem; background: rgba(5,9,19,.96); box-shadow: 0 24px 70px rgba(0,0,0,.5); }
   .primary-nav a:not(.nav-contact) { border-radius: .6rem; }
 }
+
+/* Mobile hero composition: keep the portrait and copy in separate visual zones. */
+@media (max-width: 640px) {
+  .hero {
+    min-height: auto;
+    padding-top: 1.25rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .hero-portrait-card {
+    top: 1.25rem;
+    right: var(--pad);
+    width: clamp(7.25rem, 29vw, 8.5rem);
+    padding: .3rem;
+  }
+
+  .hero-content {
+    display: block;
+    flex: none;
+    padding-top: 10.5rem;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: none;
+  }
+
+  .hero-copy > .eyebrow {
+    max-width: 17rem;
+    font-size: .58rem;
+    line-height: 1.7;
+  }
+
+  .hero h1 {
+    margin: 1.1rem 0 1.25rem;
+    font-size: clamp(4.35rem, 18.5vw, 5.6rem);
+    line-height: .88;
+  }
+
+  .hero-role {
+    max-width: 100%;
+    font-size: .62rem;
+    line-height: 1.9;
+    letter-spacing: .12em;
+  }
+
+  .hero-intro {
+    max-width: 38rem;
+    margin-top: 1rem;
+    font-size: .98rem;
+    line-height: 1.7;
+  }
+
+  .hero-seeking {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.6;
+    font-size: .6rem;
+  }
+
+  .hero-actions {
+    margin-top: 1.5rem;
+    gap: .65rem;
+  }
+
+  .hero-actions .button {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .hero-foot {
+    margin-top: 1.75rem;
+    padding-top: 1.1rem;
+    gap: 1rem;
+  }
+
+  .hero-stack {
+    gap: .65rem .9rem;
+    font-size: .62rem;
+  }
+
+  .hero-scroll { display: none; }
+  .hero-fallback { width: 115vw; right: -42%; top: 37%; opacity: .16; }
+}
