@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Public repository commits by month in 2026</title>
+  <desc id="desc">Verified repository history snapshot on 12 December 2026: March 8, April 7, May 0, June 0, July 7, August 0, September 3, October 0, November 0, December 17. Total 42 commits across 11 repositories.</desc>
+  <defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34e1ff"/><stop offset="1" stop-color="#34e1ff" stop-opacity=".18"/></linearGradient></defs>
+  <rect width="960" height="300" rx="12" fill="#080f20"/>
+  <g stroke="#33445f" stroke-opacity=".55"><path d="M76 56H930M76 108H930M76 160H930M76 212H930"/></g>
+  <g fill="#8fa3c7" font-family="monospace" font-size="12"><text x="30" y="60">16</text><text x="38" y="112">12</text><text x="46" y="164">8</text><text x="46" y="216">4</text></g>
+  <g fill="url(#bar)">
+    <rect x="105" y="108" width="42" height="104" rx="3"/><rect x="183" y="121" width="42" height="91" rx="3"/><rect x="261" y="210" width="42" height="2" rx="1"/><rect x="339" y="210" width="42" height="2" rx="1"/><rect x="417" y="121" width="42" height="91" rx="3"/><rect x="495" y="210" width="42" height="2" rx="1"/><rect x="573" y="173" width="42" height="39" rx="3"/><rect x="651" y="210" width="42" height="2" rx="1"/><rect x="729" y="210" width="42" height="2" rx="1"/><rect x="807" y="4" width="42" height="208" rx="3"/>
+  </g>
+  <g fill="#34e1ff" font-family="monospace" font-size="13" text-anchor="middle"><text x="126" y="98">8</text><text x="204" y="111">7</text><text x="438" y="111">7</text><text x="594" y="163">3</text><text x="828" y="24">17</text></g>
+  <g fill="#8fa3c7" font-family="monospace" font-size="12" text-anchor="middle"><text x="126" y="244">MAR</text><text x="204" y="244">APR</text><text x="282" y="244">MAY</text><text x="360" y="244">JUN</text><text x="438" y="244">JUL</text><text x="516" y="244">AUG</text><text x="594" y="244">SEP</text><text x="672" y="244">OCT</text><text x="750" y="244">NOV</text><text x="828" y="244">DEC</text></g>
+  <text x="76" y="280" fill="#d6ecff" font-family="monospace" font-size="12">PUBLIC COMMIT HISTORY · 2026 SNAPSHOT · 42 COMMITS · 11 REPOSITORIES</text>
+</svg>

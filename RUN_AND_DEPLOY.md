@@ -1,32 +1,77 @@
-# Run and deploy
+# Final run, verify, and deploy guide
 
-## Requirements
+This is a React + TypeScript + Vite static portfolio. The recommended primary deployment is the existing Vercel project; GitHub Pages is an optional second deployment. Keep the README and `src/data/contact.ts` portfolio URL pointed at the same primary production URL.
+
+## 1. Requirements
 
 - Node.js 20.19+ or 22.12+
-- npm
+- npm (the version bundled with the supported Node.js release)
+- Git
 
-## Install and preview
+## 2. Run locally
+
+From the repository root:
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Open the exact local URL printed by Vite. Do not open `index.html` by double-clicking it; this is a React/Vite application and needs the development server.
+Open the local URL printed by Vite. To inspect the 3D fallback behavior, try `?3d=off`; to force WebGL, try `?3d=on`. Check keyboard navigation and the operating system's reduced-motion setting.
 
-## Production build
+## 3. Production verification
 
 ```bash
+npm ci
 npm run build
 npm run preview
 ```
 
-The build command runs TypeScript checks and creates a fresh `dist/` directory. Preview the production build locally before publishing.
+The build runs TypeScript checking before generating the static site in `dist/`. Open the preview URL and check: desktop and mobile layouts, hero fallback, project details, navigation, external links, and contact actions. Do not publish if the build fails.
 
-## GitHub Pages
+## 4. Primary deployment: Vercel
 
-The Vite configuration uses `/` as its base path for the intended `arijitcodes05.github.io` user-site repository. Push the source to that repository, configure GitHub Pages to deploy the repository's `dist/` artifact using your preferred GitHub Actions workflow, and verify the live site after deployment. Do not publish the included source until the fresh local production build has passed.
+The repository is already associated with the Vercel project `arijitcodes05-portfolio` (see `.vercel/project.json`). In Vercel, confirm the GitHub repository is connected and use these settings:
 
-## Updating content
+- Framework preset: Vite
+- Root directory: `./`
+- Install command: `npm ci`
+- Build command: `npm run build`
+- Output directory: `dist`
 
-Edit the data modules in `src/data/` for profile, projects, skills, education, research, and contact information. Keep project claims aligned with what the repositories actually implement. See `UPDATE_GUIDE.md` for the content map.
+Production URL: <https://arijitcodes05-portfolio.vercel.app/>
+
+After connecting the repository, pushes to the production branch can trigger automatic deployments. Open the Vercel deployment and confirm the latest deployment is marked Ready before sharing the URL.
+
+If using the CLI instead, run `vercel login`, then `vercel` for a preview and `vercel --prod` for production from the repository root.
+
+## 5. Optional deployment: GitHub Pages
+
+The included workflow at `.github/workflows/deploy.yml` builds and deploys `dist/` whenever `main` is updated. To enable it:
+
+1. Open the repository on GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, select **GitHub Actions** as the source.
+4. Push a commit to `main`, or manually run **Deploy portfolio to GitHub Pages** from the Actions tab.
+5. Wait for both workflow jobs to complete successfully.
+6. Open <https://arijitcodes05.github.io/arijitcodes05/> and test it on desktop and mobile.
+
+The Vite configuration uses a relative asset base so the build supports both the Vercel root URL and this GitHub Pages project path. Keep Vercel as the README's primary portfolio link unless you intentionally change the primary deployment.
+
+## 6. Update portfolio content
+
+Most personal content is maintained in `src/data/`. See `UPDATE_GUIDE.md` before changing profile details, projects, research, education, skills, contact information, or activity. Update `README.md` when public project details or the primary portfolio URL change.
+
+## 7. Final release checklist
+
+- [ ] `npm ci` completes successfully.
+- [ ] `npm run build` completes without TypeScript or Vite errors.
+- [ ] Local production preview works.
+- [ ] Hero works with WebGL and with the static fallback.
+- [ ] Desktop, tablet, and mobile layouts are checked.
+- [ ] Keyboard navigation and reduced-motion behavior are checked.
+- [ ] All project, research, social, and contact links are verified.
+- [ ] README image paths resolve in GitHub.
+- [ ] Vercel production deployment is Ready and the live URL works.
+- [ ] GitHub Pages is enabled and verified only if you intend to use it.
+- [ ] No private keys, tokens, passwords, or `.env` secrets are committed.

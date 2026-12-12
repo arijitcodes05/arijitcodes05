@@ -18,6 +18,15 @@ export interface ProjectRecord {
   technicalNote?: string;
   liveUrl?: string;
   screenshots?: string[];
+  /** Deep case-study fields, used for featured projects only. */
+  theme?: 'payshield' | 'codesentinel' | 'forensics' | 'reliefdao';
+  kicker?: string;
+  workflow?: { label: string; note: string }[];
+  stackGroups?: { label: string; items: string[] }[];
+  implemented?: string[];
+  limitations?: string[];
+  nextSteps?: string[];
+  runMode?: string;
 }
 
 export interface SkillGroup {

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 112" role="img" aria-labelledby="title desc">
+  <title id="title">View the interactive portfolio website</title>
+  <desc id="desc">A static cyan and navy link banner inviting readers to open the portfolio website.</desc>
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#10274b"/><stop offset="1" stop-color="#07101d"/></linearGradient></defs>
+  <rect x="1" y="1" width="998" height="110" rx="8" fill="url(#bg)" stroke="#34e1ff" stroke-opacity=".55"/>
+  <path d="M28 27h4v58h-4" fill="#34e1ff"/>
+  <text x="58" y="42" fill="#8fa3c7" font-family="monospace" font-size="12" letter-spacing="3">PORTFOLIO  /  WEBSITE</text>
+  <text x="58" y="78" fill="#f1f6ff" font-family="Georgia,serif" font-size="31">View the portfolio</text>
+  <g transform="translate(914 56)" fill="none" stroke="#34e1ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle r="27" stroke-opacity=".3"/><path d="M-13 0h25M3-10l10 10L3 10"/></g>
+</svg>

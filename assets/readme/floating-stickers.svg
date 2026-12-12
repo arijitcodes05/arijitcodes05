@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
+  <title id="t">Arijit Saha — engineering profile stickers</title>
+  <desc id="d">Muted cyan and violet glass-effect stickers for backend engineering, application security, research, and internship availability.</desc>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dff7ff" stop-opacity=".16"/><stop offset=".52" stop-color="#7891b5" stop-opacity=".06"/><stop offset="1" stop-color="#8b7cff" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#34e1ff" stop-opacity=".56"/><stop offset="1" stop-color="#d9e5f6" stop-opacity=".13"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#34e1ff" stop-opacity=".22"/><stop offset="1" stop-color="#34e1ff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-25%" y="-45%" width="150%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".3"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="240" rx="22" fill="#050912"/>
+  <circle cx="185" cy="120" r="160" fill="url(#glow)"/>
+  <circle cx="1000" cy="100" r="180" fill="url(#glow)" opacity=".55"/>
+  <g filter="url(#shadow)" font-family="Arial,sans-serif">
+    <g transform="translate(54 48) rotate(-2 128 66)">
+      <rect width="256" height="132" rx="18" fill="url(#glass)" stroke="url(#edge)"/>
+      <path d="M18 18h54" stroke="#34e1ff" stroke-width="2" stroke-linecap="round"/>
+      <text x="20" y="58" fill="#95a8c5" font-family="monospace" font-size="11" letter-spacing="2">01 / SYSTEMS</text>
+      <text x="20" y="92" fill="#e8f1ff" font-family="Georgia,serif" font-size="24">Backend</text>
+      <text x="20" y="115" fill="#a8b8d0" font-size="12">APIs · data flows · services</text>
+    </g>
+    <g transform="translate(346 32) rotate(1.5 128 66)">
+      <rect width="256" height="132" rx="18" fill="url(#glass)" stroke="url(#edge)"/>
+      <path d="M18 18h54" stroke="#8b7cff" stroke-width="2" stroke-linecap="round"/>
+      <text x="20" y="58" fill="#95a8c5" font-family="monospace" font-size="11" letter-spacing="2">02 / TRUST</text>
+      <text x="20" y="92" fill="#e8f1ff" font-family="Georgia,serif" font-size="24">Application security</text>
+      <text x="20" y="115" fill="#a8b8d0" font-size="12">Evidence before verdicts</text>
+    </g>
+    <g transform="translate(638 48) rotate(-1.2 128 66)">
+      <rect width="256" height="132" rx="18" fill="url(#glass)" stroke="url(#edge)"/>
+      <path d="M18 18h54" stroke="#34e1ff" stroke-width="2" stroke-linecap="round"/>
+      <text x="20" y="58" fill="#95a8c5" font-family="monospace" font-size="11" letter-spacing="2">03 / RESEARCH</text>
+      <text x="20" y="92" fill="#e8f1ff" font-family="Georgia,serif" font-size="24">STEPCon '25</text>
+      <text x="20" y="115" fill="#a8b8d0" font-size="12">Co-author · WSN monitoring</text>
+    </g>
+    <g transform="translate(930 32) rotate(1.8 128 66)">
+      <rect width="216" height="132" rx="18" fill="url(#glass)" stroke="url(#edge)"/>
+      <path d="M18 18h54" stroke="#8b7cff" stroke-width="2" stroke-linecap="round"/>
+      <text x="20" y="58" fill="#95a8c5" font-family="monospace" font-size="11" letter-spacing="2">04 / NEXT</text>
+      <text x="20" y="92" fill="#e8f1ff" font-family="Georgia,serif" font-size="23">Internships</text>
+      <text x="20" y="115" fill="#a8b8d0" font-size="12">Software · AppSec</text>
+    </g>
+  </g>
+</svg>

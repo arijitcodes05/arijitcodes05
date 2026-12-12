@@ -1,10 +1,15 @@
 
 <div align="center">
 
+<<<<<<< HEAD
 <img src="assets/github-banner.png" width="100%" alt="Arijit Saha — Build. Innovate. Secure." />
+=======
+<a href="https://arijitcodes05-portfolio.vercel.app/"><img src="assets/github-banner.png" width="100%" alt="Arijit Saha — software engineering and cyber security profile banner" /></a>
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
 <br/>
 
+<<<<<<< HEAD
 <a href="https://arijitcodes05.github.io/">
   <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-OPEN_WEBSITE-071827?style=for-the-badge&logo=googlechrome&logoColor=8BE9FD&labelColor=07111F" alt="Explore Portfolio" />
 </a>
@@ -16,13 +21,21 @@
 </a>
 
 <br/><br/>
+=======
+<a href="https://arijitcodes05-portfolio.vercel.app/"><img src="assets/readme/portfolio-cta.svg" width="100%" alt="Open the interactive portfolio website" /></a>
 
-<img src="assets/circuit-divider.svg" width="100%" alt="" />
+<br />
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
+
+<a href="https://www.linkedin.com/in/arijit-saha-741b70329">LINKEDIN ↗</a> &nbsp; · &nbsp;
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=arisaha1405@gmail.com">GMAIL ↗</a> &nbsp; · &nbsp;
+<a href="https://github.com/arijitcodes05">GITHUB ↗</a>
 
 </div>
 
 <table>
 <tr>
+<<<<<<< HEAD
 <td width="27%" align="center" valign="middle">
 
 <img src="assets/profile-photo.png" width="190" alt="Arijit Saha" />
@@ -35,9 +48,16 @@
 
 </td>
 <td width="73%" valign="middle">
+=======
+<td width="21%" align="center" valign="middle">
+<img src="assets/profile-photo.png" width="150" alt="Arijit Saha profile photo" />
+</td>
+<td width="79%" valign="middle">
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
-# ARIJIT SAHA
+## ARIJIT SAHA &nbsp; / &nbsp; ENGINEERING PROFILE
 
+<<<<<<< HEAD
 ### PRE-FINAL-YEAR B.TECH STUDENT
 **Computer Science & Engineering · Cyber Security**
 
@@ -52,6 +72,13 @@ I approach engineering through a combination of **system thinking, implementatio
 <br/>
 
 `BUILD.` &nbsp; `INNOVATE.` &nbsp; `SECURE.`
+=======
+**Pre-final-year B.Tech · Computer Science & Engineering (Cyber Security)**
+
+### Backend Engineering · Application Security
+
+I build backend and security-focused systems with inspectable decisions, evidence-backed explanations, and documented limits. Open to software engineering and application-security internships, research, and project collaboration.
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
 </td>
 </tr>
@@ -59,12 +86,23 @@ I approach engineering through a combination of **system thinking, implementatio
 
 <div align="center">
 
+<<<<<<< HEAD
 `ENGINEERING` &nbsp; · &nbsp; `APPLICATION SECURITY` &nbsp; · &nbsp; `RESEARCH` &nbsp; · &nbsp; `OPEN SOURCE`
+=======
+<a href="#systems">SYSTEMS</a> &nbsp; · &nbsp;
+<a href="#capabilities">CAPABILITIES</a> &nbsp; · &nbsp;
+<a href="#research">RESEARCH</a> &nbsp; · &nbsp;
+<a href="#activity">ACTIVITY</a> &nbsp; · &nbsp;
+<a href="#contact">CONTACT</a>
+
+<img src="assets/readme/floating-stickers.svg" width="100%" alt="Glass-effect profile stickers for backend engineering, application security, research, and internships" />
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
 </div>
 
 ---
 
+<<<<<<< HEAD
 ## 00 / PROFESSIONAL OVERVIEW
 
 <table>
@@ -120,12 +158,24 @@ Connecting theoretical concepts with practical implementation through experiment
 
 <img src="https://skillicons.dev/icons?i=fastapi,django,sqlite,mysql,git,github" alt="FastAPI, Django, SQLite, MySQL, Git and GitHub" />
 
+=======
+<a id="capabilities"></a>
+
+## 01 &nbsp; / &nbsp; Capabilities
+
+<div align="center">
+<img src="assets/readme/stack.svg" width="100%" alt="Technologies documented in Arijit Saha's public project work" />
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 </div>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+| DOMAIN | PROJECT-USED TECHNOLOGIES |
+|:--|:--|
+| **Application engineering** | Python · JavaScript · TypeScript · FastAPI · Django · React |
+| **Interfaces & data** | HTML · CSS · SQLite · MySQL |
+| **Security & quality** | URL risk heuristics · dependency finding prioritization · Python `unittest` |
+| **Integrations** | OSV API · PayPal Sandbox · Git · GitHub |
 
+<<<<<<< HEAD
 **APPLICATION DEVELOPMENT**
 
 - Python
@@ -135,21 +185,25 @@ Connecting theoretical concepts with practical implementation through experiment
 - TypeScript
 - JavaScript
 - HTML / CSS
+=======
+<sub>These tools are documented in project repositories; they are not proficiency ratings.</sub>
 
-</td>
-<td width="33%" valign="top">
+<a id="systems"></a>
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
-**DATA & INTEGRATION**
+## 02 &nbsp; / &nbsp; Flagship system
 
-- SQLite
-- MySQL
-- REST-oriented workflows
-- OSV API
-- PayPal Sandbox
+<details open>
+<summary><strong>PAYSHIELD AI</strong> &nbsp; · &nbsp; Explainable transaction-risk intelligence &nbsp; · &nbsp; Expand / collapse case study</summary>
 
-</td>
-<td width="34%" valign="top">
+<div align="center">
+<a href="https://github.com/arijitcodes05/Pay-sheild"><img src="assets/readme/payshield.svg" width="100%" alt="PayShield AI architecture and transaction-risk workflow" /></a>
+</div>
 
+**The engineering problem**  
+Payment review needs observed order context and traceable rules. Missing information must remain unknown instead of silently becoming a risk signal.
+
+<<<<<<< HEAD
 **SECURITY & ENGINEERING**
 
 - URL risk heuristics
@@ -158,23 +212,33 @@ Connecting theoretical concepts with practical implementation through experiment
 - Python unittest
 - Git / GitHub
 - Software documentation
+=======
+**System design**  
+PayShield retrieves approved PayPal Sandbox orders, derives history only from orders observed locally, pseudonymizes payer IDs, applies deterministic backend rules, and stores assessments in SQLite. A bounded optional AI job explains the result; the model cannot alter the score. A labelled fallback is saved if the explanation service fails.
 
-</td>
-</tr>
-</table>
+**Implemented**  
+Inspectable point rules and score bands · manual simulator · review dashboard · activity log · mocked provider tests.
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
+**Stack**  `Python` `FastAPI` `SQLite` `React` `TypeScript` `PayPal Sandbox`
+
+<<<<<<< HEAD
 ---
 
 ## 02 / SELECTED ENGINEERING PROJECTS
 
 <sub>FOUR FEATURED PROJECTS · IMPLEMENTATION-FOCUSED CASE STUDIES</sub>
+=======
+**Trust boundary**  Local educational prototype. Its score is not fraud probability, and thresholds are not calibrated against labelled data.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/arijitcodes05/Pay-sheild"><strong>↗ OPEN THE REPOSITORY</strong></a>
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
-### 01 — PayShield AI
+</details>
 
+## 03 &nbsp; / &nbsp; Selected systems
+
+<<<<<<< HEAD
 **PAYMENT RISK INTELLIGENCE**
 
 A local prototype for evaluating risk signals in test payment orders.
@@ -187,12 +251,25 @@ A local prototype for evaluating risk signals in test payment orders.
 `PYTHON` `FASTAPI` `SQLITE` `REACT` `TYPESCRIPT`
 
 <a href="https://github.com/arijitcodes05/Pay-sheild">↗ EXPLORE SOURCE CODE</a>
+=======
+<details>
+<summary><strong>CodeSentinel</strong> &nbsp; · &nbsp; Contextual dependency-risk prioritization</summary>
 
-</td>
-<td width="50%" valign="top">
+<div align="center"><a href="https://github.com/arijitcodes05/Code-sentinel"><img src="assets/readme/codesentinel.svg" width="100%" alt="CodeSentinel dependency assessment diagram" /></a></div>
 
-### 02 — CodeSentinel
+Parses Python requirement pins, queries OSV evidence, and combines advisory severity with user-provided production, exposure, runtime, and role context. Deterministic rules set the priority; optional AI text only explains it.
 
+`Python` `FastAPI` `OSV API` `HTML` `CSS` `JavaScript`
+
+**Limit:** A review-ordering heuristic for Python/PyPI, not exploitability probability or a full software-composition platform. **[Repository ↗](https://github.com/arijitcodes05/Code-sentinel)**
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
+
+</details>
+
+<details>
+<summary><strong>URL Forensics</strong> &nbsp; · &nbsp; Transparent phishing-link analysis</summary>
+
+<<<<<<< HEAD
 **DEPENDENCY SECURITY INTELLIGENCE**
 
 A prototype focused on contextual prioritization of Python dependency vulnerability findings.
@@ -221,16 +298,26 @@ An educational browser and command-line tool for examining suspicious URL and pa
 - Page-signal inspection.
 - Browser and CLI workflows.
 - Warning reasons for security learning.
+=======
+<div align="center"><a href="https://github.com/arijitcodes05/Phising_link_analyzer"><img src="assets/readme/url-forensics.svg" width="100%" alt="URL Forensics analysis flow" /></a></div>
+
+Explains URL signals such as host shape, shorteners, lookalike names, entropy, and punycode. Optional page inspection checks forms, hidden iframes, and obfuscated scripts. Available as a browser tool and Python CLI.
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
 `PYTHON` `HTML` `CSS` `JAVASCRIPT`
 
+<<<<<<< HEAD
 <a href="https://github.com/arijitcodes05/Phising_link_analyzer">↗ EXPLORE SOURCE CODE</a>
+=======
+**Limit:** Fixed heuristics can miss new patterns or flag legitimate sites; a low score is not a safety guarantee. **[Repository ↗](https://github.com/arijitcodes05/Phising_link_analyzer)**
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
-</td>
-<td width="50%" valign="top">
+</details>
 
-### 04 — ReliefDAO
+<details>
+<summary><strong>ReliefDAO</strong> &nbsp; · &nbsp; Role-based disaster-relief workflow</summary>
 
+<<<<<<< HEAD
 **DIGITAL WORKFLOW / ROLE-BASED REVIEW**
 
 A Django demonstration modelling relief projects, donations, and supporting-proof review.
@@ -243,11 +330,21 @@ A Django demonstration modelling relief projects, donations, and supporting-proo
 `PYTHON` `DJANGO` `MYSQL` `SQLITE`
 
 <a href="https://github.com/arijitcodes05/Relief_Dao">↗ EXPLORE SOURCE CODE</a>
+=======
+<div align="center"><a href="https://github.com/arijitcodes05/Relief_Dao"><img src="assets/readme/reliefdao.svg" width="100%" alt="ReliefDAO role-based project workflow" /></a></div>
 
-</td>
-</tr>
-</table>
+A Django demonstration for NGO project approval, donation records, proof review, and community voting, with role-specific screens and local SQLite/MySQL setup paths.
 
+`Python` `Django` `SQLite` `MySQL`
+
+**Limit:** No live payment processing or blockchain, IPFS, or AI-verification integrations. **[Repository ↗](https://github.com/arijitcodes05/Relief_Dao)**
+
+</details>
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
+
+### Repository index
+
+<<<<<<< HEAD
 <div align="center">
 
 <a href="https://arijitcodes05.github.io/">
@@ -348,6 +445,61 @@ My focus is on understanding why a solution works, identifying its limitations, 
 **Open to internship opportunities, engineering collaborations, research discussions, and meaningful open-source contributions.**
 
 <br/>
+=======
+| REPOSITORY | FOCUS |
+|:--|:--|
+| [PayShield AI](https://github.com/arijitcodes05/Pay-sheild) | Inspectable rules for test payment orders |
+| [CodeSentinel](https://github.com/arijitcodes05/Code-sentinel) | Context-aware dependency finding prioritization |
+| [URL Forensics](https://github.com/arijitcodes05/Phising_link_analyzer) | Explainable URL and page heuristics |
+| [ReliefDAO](https://github.com/arijitcodes05/Relief_Dao) | Role-based relief workflow demonstration |
+| [Library Management System](https://github.com/arijitcodes05/Library_managing_system) | Django catalog, member, and loan workflows |
+| [Unit Converter](https://github.com/arijitcodes05/Unit-converter) | Python CLI and Tkinter converter |
+| [JSON To-Do List](https://github.com/arijitcodes05/JSON-To-Do-List) | CLI tasks with JSON persistence |
+| [Word Report](https://github.com/arijitcodes05/Word-Report) | Text-file word, line, and frequency report |
+| [Library Loan Helpers Tests](https://github.com/arijitcodes05/Testing-practice-library-loan-helpers) | Unit tests for loan rules and edge cases |
+| [My Portfolio](https://github.com/arijitcodes05/My_Portfolio) | Earlier HTML/CSS resume website |
+| [Profile README](https://github.com/arijitcodes05/arijitcodes05) | Profile and portfolio source |
+
+<a id="research"></a>
+
+## 04 &nbsp; / &nbsp; Research & academics
+
+**“Intelligent Control of WSN-based Monitoring Systems using Neuro-Fuzzy Models”**  
+Co-author · STEPCon 2025 proceedings · pp. 52–57  
+[IEEE Xplore / DOI ↗](https://doi.org/10.1109/STEPCon66008.2025.11473443) &nbsp; · &nbsp; [Research directory ↗](https://gnit.ac.in/wp-content/uploads/2026/06/final-research-directory-2024-2026.pdf)
+
+**B.Tech · Computer Science & Engineering (Cyber Security)**  
+Pre-final year. Current focus: computer science fundamentals, backend software, application security, and engineering research.
+
+## 05 &nbsp; / &nbsp; Engineering method
+
+```text
+PROBLEM → TRUST BOUNDARIES → REVIEWABLE DESIGN → IMPLEMENTATION
+       → TEST IMPORTANT PATHS → DOCUMENT EVIDENCE & LIMITS → ITERATE
+```
+
+<a id="activity"></a>
+
+## 06 &nbsp; / &nbsp; Repository activity
+
+<div align="center"><img src="assets/readme/activity.svg" width="100%" alt="Public repository commit history by month in 2026" /></div>
+
+Verified snapshot from **12 December 2026**: **42 dated commits across 11 public repositories**. Commit counts describe repository history, not effort or code quality. [Open the interactive activity section ↗](https://arijitcodes05-portfolio.vercel.app/#activity)
+
+<a id="contact"></a>
+
+## Contact / next collaboration
+
+Open to software engineering and application-security internships, research discussion, and project collaboration.
+
+<div align="center">
+
+<a href="https://arijitcodes05-portfolio.vercel.app/"><img src="assets/readme/portfolio-cta.svg" width="100%" alt="Visit the interactive portfolio website" /></a>
+
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=arisaha1405@gmail.com">COMPOSE IN GMAIL ↗</a> &nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/arijit-saha-741b70329">LINKEDIN ↗</a> &nbsp; · &nbsp;
+<a href="https://github.com/arijitcodes05">GITHUB ↗</a>
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
 <a href="mailto:arisaha1405@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-START_A_CONVERSATION-071827?style=for-the-badge&logo=gmail&logoColor=8BE9FD" alt="Email" />
@@ -369,10 +521,14 @@ My focus is on understanding why a solution works, identifying its limitations, 
 
 <br/><br/>
 
+<<<<<<< HEAD
 <img src="assets/circuit-divider.svg" width="100%" alt="" />
 
 <sub>ENGINEERING IS AN ITERATIVE PROCESS.</sub>
 
 <sub>DESIGNED TO EVOLVE WITH EVERY PROJECT, EXPERIMENT AND TECHNICAL MILESTONE.</sub>
+=======
+<sub>BUILD · INNOVATE · SECURE</sub>
+>>>>>>> acdda4d (Finalize portfolio and GitHub profile)
 
 </div>

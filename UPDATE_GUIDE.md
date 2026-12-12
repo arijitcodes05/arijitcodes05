@@ -1,6 +1,6 @@
 # Portfolio update guide
 
-This repository contains two related pieces: the GitHub profile README and a responsive portfolio website built with React, TypeScript, and Vite. The website is not deployed yet.
+This repository contains two related pieces: the GitHub profile README and a responsive portfolio website built with React, TypeScript, and Vite. The portfolio's Vercel production URL is listed in [RUN_AND_DEPLOY.md](RUN_AND_DEPLOY.md).
 
 ## Preview the website
 
@@ -25,7 +25,7 @@ The compiled site is written to `dist/`. Vite's development server and preview s
 The content modules are in `src/data/`:
 
 - `profile.ts`: name, study stage, short introduction, focus, and engineering approach.
-- `projects.ts`: the repository directory and the four detailed case studies. Keep each repository URL and project description aligned with its source and README. Add a `featuredOrder` only when you want a project in the case-study section.
+- `projects.ts`: the website's repository directory and featured case studies. Add a new object to the `projects` array with a unique `id`, `title`, `description`, `category`, `technologies`, and `repoUrl`. The directory, search, filters, and technology summaries are generated from this array. To add it to the case-study section, also provide `featuredOrder` and the case-study fields (`problem`, `solution`, `contribution`, `workflow`, stack groups, implementation details, limitations, and next steps). The case-study heading and numbering update to match the number of featured projects. After editing, run `npm run build`, then publish the changes with `vercel --prod` (or push to the connected GitHub repository if automatic deployments have been enabled).
 - `skills.ts`: the technologies and topics shown in the capabilities section. Add only items supported by project work or other verifiable experience.
 - `education.ts`: degree/program and study stage. Institution and dates are optional and should be added only when confirmed.
 - `research.ts`: paper title, co-author role, venue, year, pages, and source links. Do not add indexing or publication claims without a source.
@@ -36,16 +36,16 @@ Each content record uses a unique `id`. `validatePortfolio.ts` checks IDs, requi
 
 ## Update images
 
-- `assets/github-banner.png` is the original GitHub README banner. Keep its contents and proportions intact when replacing it; the README displays it at full width.
-- `assets/profile-photo.png` is the source portrait used by the README.
-- `assets/portfolio-portrait.jpg` is a compressed copy of that portrait used by the website hero.
+- `assets/readme/hero-banner.svg` is the static GitHub README banner.
+- `assets/readme/stack.svg` is the local, verified technology graphic used in the README.
+- `assets/portfolio-portrait.jpg` is the cropped portrait used by the website, README, and social preview image.
 - `assets/circuit-divider.svg` is the thin section divider used in the README.
 
 If you replace the site portrait, keep the `<img>` dimensions in `src/App.tsx` accurate and retain a square crop that keeps the face visible at phone widths. Use descriptive alt text for meaningful images.
 
 ## Update the GitHub profile README
 
-Edit `README.md`. Its relative image links are intended for GitHub rendering. Keep the selected-project descriptions factual, the full repository directory complete, and contact links consistent with `src/data/contact.ts`. `README.backup.md` is the preserved original backup; do not use it as the working README.
+Edit `README.md`. Its relative image links are intended for GitHub rendering. Keep the selected-project descriptions factual, the full repository directory complete, and contact links consistent with `src/data/contact.ts`. Add new repositories to the README directory manually; it does not auto-sync with `projects.ts` or GitHub. The EMAIL buttons open Gmail's compose page; visitors need to be signed in to Gmail to send from there. `README.backup.md` is the preserved original backup; do not use it as the working README.
 
 ## Responsive layout and styling
 

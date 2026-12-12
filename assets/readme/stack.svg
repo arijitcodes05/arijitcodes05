@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 172" role="img" aria-labelledby="title desc">
+  <title id="title">Technology documented in Arijit Saha's public projects</title>
+  <desc id="desc">Python, FastAPI, Django, React, TypeScript, JavaScript, SQLite, MySQL, HTML, CSS, Git and GitHub.</desc>
+  <rect width="1100" height="172" rx="12" fill="#080f20" stroke="#30425e"/>
+  <g fill="#8fa3c7" font-family="monospace" font-size="12" letter-spacing="2"><text x="28" y="34">APPLICATION</text><text x="28" y="92">DATA</text><text x="28" y="150">WORKFLOW</text></g>
+  <g fill="#d6ecff" font-family="Arial,sans-serif" font-size="16">
+    <text x="210" y="34">Python</text><text x="326" y="34">FastAPI</text><text x="450" y="34">Django</text><text x="560" y="34">React</text><text x="654" y="34">TypeScript</text><text x="808" y="34">JavaScript</text><text x="952" y="34">HTML · CSS</text>
+    <text x="210" y="92">SQLite</text><text x="326" y="92">MySQL</text><text x="450" y="92">OSV API</text><text x="590" y="92">PayPal Sandbox</text>
+    <text x="210" y="150">Git</text><text x="278" y="150">GitHub</text><text x="380" y="150">Python unittest</text><text x="580" y="150">Evidence-led security analysis</text>
+  </g>
+  <g stroke="#30425e"><path d="M190 16v40M190 74v40M190 132v24"/><path d="M28 56h1044M28 114h1044"/></g>
+  <circle cx="190" cy="36" r="3" fill="#34e1ff"/><circle cx="190" cy="94" r="3" fill="#34e1ff"/><circle cx="190" cy="144" r="3" fill="#34e1ff"/>
+</svg>

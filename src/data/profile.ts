@@ -1,12 +1,14 @@
 export const profile = {
   name: 'Arijit Saha',
-  academicPosition: 'Third-year CSE (Cyber Security) student',
+  academicPosition: 'Pre-final-year B.Tech student',
+  program: 'Computer Science & Engineering · Cyber Security',
   headline: 'Backend Engineering · Application Security',
   tagline: 'BUILD. INNOVATE. SECURE.',
+  seeking: 'Seeking software engineering and application security internships',
   introduction:
-    'I build practical software, explore security problems, and strengthen my engineering fundamentals through implementation and research.',
+    'I work at the boundary between backend engineering and application security, building evidence-first prototypes: deterministic risk rules, context-aware security signals, and systems that explain their decisions—and their limits.',
   about:
-    'I’m a third-year Computer Science and Engineering student specializing in Cyber Security. My current direction is backend engineering and application security: I like understanding how APIs, data, and security decisions fit together, then building small tools that make those decisions inspectable.',
+    'I’m a pre-final-year B.Tech student in Computer Science and Engineering with a Cyber Security specialization. I like engineering decisions that stand up to inspection. Across backend APIs, payment-risk prototypes, dependency triage, and phishing analysis, I focus on the evidence behind a result: what the system knows, what it assumes, and when its answer should not be trusted.',
   focus:
     'Building backend applications, strengthening application security fundamentals, and practicing testing, data structures, networking, and secure software design.',
   engineeringApproach:

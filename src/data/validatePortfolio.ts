@@ -82,7 +82,9 @@ export function validatePortfolioData(): string[] {
   errors.push(...validWebUrl(contact.githubUrl, 'contact.githubUrl'));
   errors.push(...validWebUrl(contact.linkedinUrl, 'contact.linkedinUrl'));
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email)) errors.push('contact.email is malformed.');
-  if (contact.emailUrl !== `mailto:${contact.email}`) errors.push('contact.emailUrl must match contact.email exactly.');
+  if (contact.emailUrl !== `mailto:${contact.email}`) errors.push('contact.emailUrl must be a mailto link for contact.email.');
+  if (contact.gmailUrl !== `https://mail.google.com/mail/?view=cm&fs=1&to=${contact.email}`) errors.push('contact.gmailUrl must open a Gmail compose draft for contact.email.');
+  errors.push(...validWebUrl(contact.gmailUrl, 'contact.gmailUrl'));
   if (contact.portfolioUrl) errors.push(...validWebUrl(contact.portfolioUrl, 'contact.portfolioUrl'));
 
   return errors;

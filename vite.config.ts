@@ -3,10 +3,12 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  // The intended arijitcodes05.github.io site is hosted at the domain root.
-  base: '/',
+  // Relative base: the same build works at a user site (name.github.io), a project site
+  // (name.github.io/repo/) or any static host, because every asset URL is relative to index.html.
+  base: './',
   build: {
     outDir: 'dist',
     sourcemap: false,
+    chunkSizeWarningLimit: 1000, // the lazily loaded WebGL chunk (three + R3F) is intentionally separate
   },
 });
